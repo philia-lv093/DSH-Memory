@@ -1,0 +1,10 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dsh-memory-bookmark" x1="11" y1="5" x2="25" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5C8DFF"/>
+      <stop offset="1" stop-color="#3B6BE8"/>
+    </linearGradient>
+  </defs>
+  <path d="M10.75 7.25C10.75 5.73 11.98 4.5 13.5 4.5h9c1.52 0 2.75 1.23 2.75 2.75v23.2c0 .93-1.08 1.45-1.8.86L18 27.02l-5.45 4.29c-.72.59-1.8.07-1.8-.86V7.25Z" fill="url(#dsh-memory-bookmark)"/>
+  <path d="M18 11.1l1.35 2.92 3.15.47-2.28 2.23.54 3.12L18 18.34l-2.76 1.5.54-3.12-2.28-2.23 3.15-.47L18 11.1Z" fill="#FFF6D8"/>
+</svg>

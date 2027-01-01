@@ -1,0 +1,43 @@
+{
+  "name": "@local/dsh-memory",
+  "version": "1.1.0-alpha.2",
+  "private": true,
+  "type": "module",
+  "description": "ChatGPT-style long-term memory for DeepSeek Harness: learn durable preferences and facts across chats, recall them later, and manage them in Settings.",
+  "license": "UNLICENSED",
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "CHANGELOG.md",
+    "TEST-REPORT.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general"
+      ]
+    }
+  }
+}

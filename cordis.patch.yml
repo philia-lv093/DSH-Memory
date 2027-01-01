@@ -1,0 +1,14 @@
+- insert:
+    - id: dsh-memory
+      name: '@local/dsh-memory'
+      config:
+        # Maximum number of saved memories (1-300).
+        maxMemories: 80
+        # Maximum total characters stored across all memories (500-20000).
+        maxChars: 6000
+        # Maximum characters in one memory (20-2000).
+        maxItemChars: 300
+        # Optional fixed extraction route. Leave both empty to use the model
+        # that handled the completed chat turn.
+        # provider: deepseek-account
+        # model: deepseek-flash

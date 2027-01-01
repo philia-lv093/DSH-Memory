@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Memory",
+    "description": "ChatGPT-style long-term memory for DSH: learns durable preferences and facts from chats and recalls them in later sessions. Manage everything in Settings > Memory. Automatic learning is on by default and makes one extra model request after each meaningful completed turn, using additional tokens; trivial replies are skipped and it can be turned off there. Memories are stored locally and shared across every chat in this DSH installation."
+  }
+}
