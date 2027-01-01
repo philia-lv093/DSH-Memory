@@ -1,4 +1,4 @@
-# PhiLia Memory · DeepSeek Harness 长期记忆
+# DSH Memory · DeepSeek Harness 长期记忆
 
 适用于 DSH 0.4.0-rc.2 的社区插件。可跨对话保存、修改和查找偏好，支持中文和英文关键词。当前预览版为 1.1.0-alpha.2。
 
